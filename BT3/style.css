@@ -1,0 +1,66 @@
+/* Reset CSS */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background-color: #f8f8f8;
+  padding: 50px 20px;
+}
+
+.menu-title {
+  text-align: center;
+  margin-bottom: 40px;
+  font-size: 1.5rem;
+  color: #333;
+}
+
+/* 1. Thiết lập Container cho danh sách sản phẩm */
+.product-list {
+  display: flex; /* Kích hoạt Flexbox */
+  flex-wrap: wrap; /* QUAN TRỌNG: Cho phép các item xuống dòng */
+  justify-content: center; /* Căn giữa các thẻ trên mỗi dòng */
+  gap: 20px; /* Tạo khoảng cách giữa các thẻ món ăn */
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* 2. Thiết lập thẻ sản phẩm (Card) */
+.product-card {
+  background-color: white;
+  width: 200px; /* Độ rộng cố định cho mỗi thẻ */
+  border-radius: 10px;
+  overflow: hidden; /* Để ảnh không bị tràn khỏi bo góc */
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+  transition: transform 0.3s ease;
+}
+
+.product-card:hover {
+  transform: translateY(-5px); /* Hiệu ứng nổi lên khi di chuột */
+}
+
+.product-card img {
+  width: 100%;
+  height: 150px;
+  object-fit: cover; /* Giữ tỉ lệ ảnh không bị móp */
+}
+
+.info {
+  padding: 15px;
+  text-align: center;
+}
+
+.info h3 {
+  font-size: 0.95rem;
+  margin-bottom: 8px;
+  color: #444;
+}
+
+.info .price {
+  font-size: 0.85rem;
+  font-weight: bold;
+  color: #e44d26; /* Màu cam đỏ cho giá tiền */
+}

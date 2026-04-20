@@ -1,0 +1,46 @@
+/* Reset định dạng mặc định của trình duyệt */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+/* Container chính sử dụng Flexbox */
+.navbar {
+  display: flex; /* Kích hoạt Flexbox */
+  justify-content: space-between; /* Đẩy Logo sang trái, Menu sang phải */
+  align-items: center; /* Căn giữa theo chiều dọc */
+  background-color: #333c4d; /* Màu nền tối */
+  padding: 15px 50px; /* Khoảng cách lề trong */
+  color: white;
+}
+
+/* Định dạng cho Logo */
+.logo {
+  font-size: 1.2rem;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+/* Định dạng danh sách các liên kết */
+.nav-links {
+  display: flex; /* Xếp các thẻ li nằm ngang */
+  list-style: none; /* Bỏ dấu chấm đầu dòng */
+}
+
+.nav-links li {
+  margin-left: 25px; /* Khoảng cách giữa các mục menu */
+}
+
+.nav-links a {
+  text-decoration: none; /* Bỏ gạch chân */
+  color: #d1d5db; /* Màu chữ mặc định */
+  font-size: 0.9rem;
+  transition: color 0.3s ease; /* Hiệu ứng đổi màu mượt mà */
+}
+
+/* Hiệu ứng khi di chuột (Hover) */
+.nav-links a:hover {
+  color: #ffffff; /* Chữ sáng lên khi hover */
+}

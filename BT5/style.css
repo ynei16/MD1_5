@@ -1,0 +1,57 @@
+/* Reset CSS cơ bản */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+/* Định dạng Footer */
+.footer {
+  display: flex; /* Kích hoạt Flexbox */
+  justify-content: space-between; /* Đẩy copyright sang trái, social sang phải */
+  align-items: center; /* Căn giữa theo chiều dọc */
+
+  background-color: #333c4d; /* Màu nền xanh đen tối như ảnh */
+  color: #ffffff; /* Màu chữ trắng */
+  padding: 20px 50px; /* Khoảng cách lề trong */
+  font-size: 0.9rem;
+}
+
+/* Định dạng danh sách mạng xã hội */
+.social-links {
+  display: flex; /* Xếp các link nằm ngang */
+  list-style: none; /* Bỏ dấu chấm tròn */
+}
+
+.social-links li {
+  margin-left: 20px; /* Khoảng cách giữa các mạng xã hội */
+}
+
+.social-links a {
+  text-decoration: none; /* Bỏ gạch chân */
+  color: #ffffff; /* Màu chữ */
+  transition: opacity 0.3s;
+}
+
+.social-links a:hover {
+  opacity: 0.7; /* Hiệu ứng mờ đi nhẹ khi di chuột */
+}
+
+/* Hỗ trợ Responsive đơn giản cho màn hình điện thoại */
+@media (max-width: 600px) {
+  .footer {
+    flex-direction: column; /* Chuyển thành hàng dọc trên màn hình nhỏ */
+    gap: 15px;
+    text-align: center;
+  }
+
+  .social-links {
+    justify-content: center;
+    padding: 0;
+  }
+
+  .social-links li {
+    margin: 0 10px;
+  }
+}

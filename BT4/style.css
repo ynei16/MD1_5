@@ -1,0 +1,53 @@
+/* Reset CSS */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background-color: #f9f9f9;
+  padding-top: 100px;
+}
+
+.container {
+  max-width: 1000px; /* Giới hạn độ rộng tối đa để dễ quan sát */
+  margin: 0 auto;
+  text-align: center;
+}
+
+.title {
+  margin-bottom: 30px;
+  font-size: 1.2rem;
+  color: #333;
+}
+
+/* Thẻ cha chứa các dịch vụ */
+.service-list {
+  display: flex; /* Kích hoạt Flexbox */
+  gap: 15px; /* Khoảng cách giữa các thẻ */
+  padding: 20px;
+}
+
+/* Thẻ con (Service Items) */
+.service-item {
+  background-color: #007bff; /* Màu xanh giống trong ảnh */
+  color: white;
+  padding: 30px 20px;
+  border-radius: 8px;
+  font-weight: bold;
+
+  /* QUAN TRỌNG: Thuộc tính then chốt của bài này */
+  flex-grow: 1; /* Tự động kéo giãn để chia đều không gian trống */
+
+  display: flex; /* Dùng flex để căn chữ ra giữa thẻ xanh */
+  justify-content: center;
+  align-items: center;
+  transition: background-color 0.3s;
+}
+
+.service-item:hover {
+  background-color: #0056b3; /* Đổi màu khi di chuột vào */
+  cursor: pointer;
+}

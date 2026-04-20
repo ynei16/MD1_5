@@ -1,0 +1,69 @@
+/* Reset CSS */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  background-color: #fcfcfc;
+  padding: 50px 20px;
+}
+
+.projects-section {
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.title {
+  text-align: center;
+  margin-bottom: 50px;
+  color: #333;
+}
+
+/* Cấu trúc chung của một Item dự án */
+.project-item {
+  display: flex; /* Kích hoạt Flexbox */
+  align-items: center; /* Căn giữa nội dung theo chiều dọc */
+  background: white;
+  margin-bottom: 30px;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+}
+
+/* QUAN TRỌNG: Class đảo ngược cho khối thứ 2 */
+.project-item.reverse {
+  flex-direction: row-reverse; /* Đảo ngược trục chính: từ Phải sang Trái */
+}
+
+/* Định dạng phần ảnh */
+.project-image {
+  flex: 1; /* Chiếm 50% độ rộng */
+}
+
+.project-image img {
+  width: 100%;
+  height: 300px;
+  display: block;
+  object-fit: cover; /* Giữ ảnh không bị méo */
+}
+
+/* Định dạng phần thông tin */
+.project-info {
+  flex: 1; /* Chiếm 50% độ rộng còn lại */
+  padding: 40px;
+}
+
+.project-info h3 {
+  font-size: 1.4rem;
+  margin-bottom: 15px;
+  color: #2c3e50;
+}
+
+.project-info p {
+  color: #666;
+  line-height: 1.6;
+  font-size: 0.95rem;
+}
